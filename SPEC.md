@@ -879,4 +879,5 @@ namespace, the tool and where its block is documented.
 
 | Namespace | Tool |
 |---|---|
-| `terminus` | [Terminus](https://github.com/danil-labs), a desktop harness for coding CLIs |
+| `danil` | [Danil](https://github.com/danil-labs/danil), desktop and cloud agentic workspace (fields such as `icon`, documented in `danil-labs/danil` and `danil-labs/danil-engine`) |
+| `terminus` | [Terminus](https://github.com/danil-labs), legacy name of Danil |

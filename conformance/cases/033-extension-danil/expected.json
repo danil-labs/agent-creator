@@ -1,0 +1,13 @@
+{
+  "description": "The danil extension block with its own version passes strict validation and its tool-specific fields remain opaque to the standard.",
+  "profile": "format",
+  "args": [
+    "--strict"
+  ],
+  "agents": {
+    "a": {
+      "verdict": "pass",
+      "codes": []
+    }
+  }
+}

@@ -69,6 +69,9 @@ is designed for the imagined case.
      reviewer is `read-only` with `["read"]`.
    - `requires`: only what the role cannot work without, each with a `why` a
      person can approve. Never a path, URL, command or secret: name a slot.
+   - `extensions`: optional tool-specific blocks, each carrying its own positive
+     integer `version` (for example `"extensions": { "danil": { "version": 1, "icon": "<slug>" } }`;
+     see `SPEC.md` § 7.12 and Appendix B). Never put a tool's fields at the root.
    - For a shared agent: a `version`, and its own files cited relative to its
      folder (`GUIDE.md` § 11).
 7. **The other agents.** If the new one receives or hands off work, update the
@@ -119,6 +122,8 @@ passes, the agent is not done, even if everything else is.
 - **Do not copy an `id`.** Two agents with one `id` share one memory.
 - **Do not put locations or secrets in the manifest.** The environment binds
   slots.
+- **Do not put tool-specific settings at the root of `agent.json`.** Put them
+  under `extensions.<tool>` with a positive integer `version` (`SPEC.md` § 7.12).
 - **Do not call an agent done on the default mode.** Reading mode lets warnings
   through; the skill closes only on `--strict`.
 - **Do not give it a personality or motivational text.** They do not change any

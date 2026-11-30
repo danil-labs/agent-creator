@@ -6,7 +6,17 @@ the validator follows [Semantic Versioning](https://semver.org).
 
 ## [Unreleased]
 
+### Added
+
+- Registered the `danil` extension namespace in `SPEC.md` Appendix B alongside
+  the legacy `terminus` namespace, and added strict conformance cases
+  `033-extension-danil` and `034-extension-danil-at-root`.
+
 ### Changed
+
+- The `create-agent` skill documents `extensions.<tool>` (with `version`, e.g.
+  `extensions.danil`) in step 6 and warns against tool blocks at the manifest
+  root.
 
 - The `create-agent` skill closes only when the validator passes with
   `--strict`, for every agent it creates, reviews or fixes, shared or not.
