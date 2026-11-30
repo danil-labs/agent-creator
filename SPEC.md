@@ -515,7 +515,7 @@ Tool-specific settings, one block per tool.
   fields (§ 9.2).
 
 ```json
-"extensions": { "terminus": { "version": 1 } }
+"extensions": { "danil": { "version": 1, "icon": "planet" } }
 ```
 
 ### 7.13 `name` and `description`

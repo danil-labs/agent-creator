@@ -71,6 +71,11 @@ is designed for the imagined case.
      person can approve. Never a path, URL, command or secret: name a slot.
    - For a shared agent: a `version`, and its own files cited relative to its
      folder (`GUIDE.md` § 11).
+   - `extensions`: tool-specific settings, each under its own namespace with a
+     positive integer `version` (`SPEC.md` § 7.12). In Danil, an agent's icon
+     is declared under `extensions.danil` as `{"version": 1, "icon": "<slug>"}`
+     using a neutral icon ID from Danil's icon library — never a role name,
+     an image file, a separate JSON file, or a frontmatter key.
 7. **The other agents.** If the new one receives or hands off work, update the
    `agent.md` on the other side of the handoff, and the agents table in the
    repository's `AGENTS.md`.
@@ -114,7 +119,8 @@ passes, the agent is not done, even if everything else is.
 - **Do not copy the method into the agent.** It diverges on the first edit.
 - **Do not invent paths, commands or lessons** to make the file look complete.
 - **Do not add fields to the frontmatter.** `tools` and `model` tie the agent to
-  a CLI; portable limits go in `agent.json` `permissions`.
+  a CLI; portable limits go in `agent.json` `permissions`, and tool-specific
+  settings (such as Danil's `icon`) go in `agent.json` `extensions.<tool>`.
 - **Do not repeat `name` or `description` in `agent.json`.**
 - **Do not copy an `id`.** Two agents with one `id` share one memory.
 - **Do not put locations or secrets in the manifest.** The environment binds
