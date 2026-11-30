@@ -120,9 +120,9 @@ it follows the same path, writes the manifest and runs the validator.
   `allowed-tools`, `scripts/`, `references/`, `assets/` and all.
 - **Harnesses.** A tool that runs agents implements
   [SPEC § 12](SPEC.md#12-harness-conformance) and passes the `format` profile of
-  the [conformance corpus](conformance/). [Terminus](https://github.com/danil-labs)
-  is one such harness; its settings live in `extensions.terminus`, and nothing
-  in the format depends on it.
+  the [conformance corpus](conformance/). [Danil](https://github.com/danil-labs/danil)
+  is one such harness; its settings live in `extensions.danil` (formerly
+  `extensions.terminus`), and nothing in the format depends on it.
 
 ## What is in this repository
 

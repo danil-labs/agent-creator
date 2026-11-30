@@ -1,0 +1,15 @@
+{
+  "description": "A danil block placed at the root instead of under extensions is an unknown field and fails strict validation.",
+  "profile": "format",
+  "args": [
+    "--strict"
+  ],
+  "agents": {
+    "a": {
+      "verdict": "fail",
+      "codes": [
+        "W_UNKNOWN_FIELD"
+      ]
+    }
+  }
+}
