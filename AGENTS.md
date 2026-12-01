@@ -63,3 +63,13 @@ Their flows live in each `agent.md`, under `.agents/agents/`.
 | `conformance/README.md` | How the corpus is laid out and how to test a reader against it |
 | `CONTRIBUTING.md` | How to propose a field or a rule |
 | `CHANGELOG.md` | What changed in each release |
+
+## Reference to `danil-workspace`
+
+This repository is part of the Danil ecosystem. Universal engineering rules and cross-repo architecture live in [`danil-labs/danil-workspace`](https://github.com/danil-labs/danil-workspace):
+
+- **Universal rules (`AGENTS.md` only, zero `CLAUDE.md`):** `danil-workspace/AGENTS.md` (`../AGENTS.md` in a local workspace).
+- **Ecosystem map and architecture:** `danil-workspace/docs/architecture/SYSTEM.md` and `danil-workspace/docs/ARCHITECTURE.md`.
+- **Reference codemap:** `danil-workspace/docs/codemap/README.md`.
+
+> Mandatory policy: keep `AGENTS.md` at the repository root as the sole agent guide across all models and tools. Do not create or maintain `CLAUDE.md` files.
