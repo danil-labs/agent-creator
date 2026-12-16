@@ -73,3 +73,5 @@ This repository is part of the Danil ecosystem. Universal engineering rules and 
 - **Reference codemap:** `danil-workspace/docs/codemap/README.md`.
 
 > Mandatory policy: keep `AGENTS.md` at the repository root as the sole agent guide across all models and tools. Do not create or maintain `CLAUDE.md` files.
+
+- **Datos de clientes prohibidos:** Nunca uses nombres, dominios, correos, teléfonos ni `org_id` de clientes reales en código, ejemplos, placeholders, tests ni docs (validado en CI por `scripts/check-no-client-data.mjs`).
